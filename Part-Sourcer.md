@@ -1,5 +1,5 @@
 To populate the database with extrusion parts, the part sourcer needs to be run.
-To do that, the following needs to be configured:
+To do that, the following needs to be done:
 
 1. Configuration class needs to have set the following options:
    *  DEFAULT_DATABASE_NAME. Contains the name of the database to save the parts in. Note that this database will be cleared upon running the Part Sourcer.
