@@ -13,10 +13,10 @@ To do that, the following needs to be configured:
 
     gradle jar
 
-4. There should now be a jar file called build/libs/crawler.jar (the metadata of the jar can be configured in build.gradle). Execute it with the commmand
+4. There should now be a jar file called build/libs/crawler.jar (the metadata of the jar can be configured in build.gradle). Executing it will clear the database, then crawl through the manufacturers' websites to collect information about extrusion parts and save them to the database. It might take a while depending on the config settings (e.g. for Seagate Plastics with unbounded number of pages visited, it takes about 30 minutes). Execute it with the commmand
 
     java -jar build/libs/crawler.jar
 
-This will clear the database, then crawl through the manufacturers' websites to collect information about extrusion parts and save them to the database. It might take a while depending on the config settings (e.g. for Seagate Plastics with unbounded number of pages visited, it takes about 30 minutes).
+
 
 5. You can check the contents of the database using MongoDB's interface options.
